@@ -24,6 +24,9 @@ histórico é o Git do repositório).
 - **Pendências novas:** `PEND-09` (`equipe.md` não fornecido), `PEND-10`
   (automação de navegador).
 - **Não alterado:** nenhuma linha de produto; a etapa foi de processo e teste.
+- **Fechamento:** o push de `main` disparou o workflow "Deploy to GitHub Pages";
+  `verify` e deploy passaram (run `52009465155`, 31 s), registrado como `TA-04`
+  PASSOU em `teste/teste.md` v3 (commit `2a9c373`).
 
 ## 2026-12-26 — versão 1 (criação)
 

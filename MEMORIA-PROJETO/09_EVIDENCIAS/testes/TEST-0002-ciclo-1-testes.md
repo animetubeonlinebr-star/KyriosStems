@@ -5,7 +5,7 @@
 - Data: 2026-12-26
 - Ambiente: Linux, Node v24.22.3, Python 3 `http.server` (portas 12000 e 12001),
   Chromium via automação de navegador
-- Commit testado: `main @ c5a19e5`
+- Commit testado: `main @ c5a19e5` (CI em `main @ 2a9c373`)
 - Rotina: `teste/teste.md` (branch `main`), seções 4 a 8
 - Relacionados: `REQ-0305`, `PROC-0006`, `TASK-0005`, `BUG-0001`, `BUG-0007`,
   `BUG-0008`, `BUG-0009`
@@ -17,7 +17,7 @@
 | TA-01 `npm run check` | PASSOU — 21 módulos, 134 classes, 2 páginas, 0 problemas |
 | TA-02 sintaxe (21 módulos) | PASSOU — nenhum `SyntaxError` |
 | TA-03 `check:memoria` | NAO_APLICAVEL em `main` (existe na branch `memoria`) |
-| TA-04 CI | NAO_EXECUTADO (dispara no push; verificado depois em `origin/main`) |
+| TA-04 CI | PASSOU — run `52009465155`, workflow "Deploy to GitHub Pages", 31 s (verify + deploy) |
 | TM-01…TM-16 | 13 PASSOU (1 com ressalva) · 1 FALHOU · 2 BLOQUEADO |
 | TNF-01…TNF-06 | 2 PASSOU · 1 PASSOU parcial · 2 NAO_EXECUTADO · 1 BLOQUEADO |
 

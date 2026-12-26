@@ -2,11 +2,11 @@
 
 - **Versão do projeto:** `package.json` 2.0.0 (`js/core/constants.js` ainda diz
   1.0.0 — `BUG-0004`)
-- **Base verificada:** `main @ c5a19e5` ("Cria a rotina completa de testes e registra
-  o ciclo 1"), clone raso
+- **Base verificada:** `main @ 2a9c373` ("Fecha o ciclo 1 com o resultado do CI");
+  o ciclo de testes rodou em `main @ c5a19e5`, clone raso
 - **Última verificação do estado real:** 2026-12-26 (inspeção de código +
   `npm run check` + `npm run check:memoria` + ciclo 1 de testes no navegador)
-- **Memória:** versão 1
+- **Memória:** versão 2
 
 ## Módulos existentes
 
