@@ -1,6 +1,7 @@
 # INDEX — mapa da memória
 
-- Memória versão 1 · atualizada em 2026-12-26 · norma: `memoria.md`
+- Memória versão 2 · atualizada em 2026-12-26 · norma: `memoria.md`
+- Produto e testes em `main`; memória aqui (`ADR-0010`)
 - Fora daqui: `README.md` (produto), `AGENTS.md` (convenções), `js/`, `css/`,
   `tests/`, `exemplo/song.json`
 
@@ -19,23 +20,24 @@
 | Arquivo | Conteúdo |
 |---|---|
 | `tarefa-atual.md` | tarefa em execução, restrições, referências |
-| `encerramentos/TASK-0001-encerramento.md` | relatório de encerramento da criação da memória |
+| `encerramentos/TASK-0001-encerramento.md` | encerramento da criação da memória |
+| `encerramentos/TASK-0005-encerramento.md` | encerramento da rotina de testes e do processo |
 
 ### 2. Conhecimento consolidado
 
 | Pasta | Conteúdo | Índice próprio |
 |---|---|---|
 | `01_IDENTIDADE/` | objetivo, escopo, público-alvo, glossário | — |
-| `02_REQUISITOS/` | 19 requisitos (`REQ-*`) funcionais, não funcionais e restrições | `02_REQUISITOS/README.md` |
+| `02_REQUISITOS/` | 25 requisitos: funcionais, não funcionais, restrições e processo (`REQ-03xx`) | `02_REQUISITOS/README.md` |
 | `03_ARQUITETURA/` | visão geral, componentes, dados/integrações, diagrama e **proposta** de envio | — |
-| `04_DECISOES/ADR/` | 9 ADRs (`ADR-0001`…`ADR-0009`) | — |
+| `04_DECISOES/ADR/` | 10 ADRs (`ADR-0001`…`ADR-0010`) | — |
 
 ### 3. Memória histórica — `05_HISTORICO/`
 
 | Pasta | Conteúdo |
 |---|---|
-| `eventos/` | `EVT-0001`…`EVT-0005` (arquiteturas anteriores, remoção do Firebase, conversa de 2026-12-07, criação da memória) |
-| `problemas/` | `BUG-0001`…`BUG-0006` |
+| `eventos/` | `EVT-0001`…`EVT-0006` (arquiteturas anteriores, remoção do Firebase, conversa de 2026-12-07, criação da memória, rotina de testes) |
+| `problemas/` | `BUG-0001`…`BUG-0009` |
 | `solucoes/` | `SOL-0001` (contrato de repositório), `SOL-0002` (verificação estática) |
 | `tentativas/` | `TENT-0001` (escrita anônima no Drive: rejeitada) |
 | `conflitos/` | `CONFLITO-0001`…`CONFLITO-0003` |
@@ -43,17 +45,18 @@
 ### 4. Memória procedimental — `06_PROCEDIMENTOS/`
 
 `desenvolvimento.md` · `instalacao.md` · `compilacao.md` · `testes.md` ·
-`publicacao.md` (`PROC-0001`…`PROC-0005`)
+`publicacao.md` · `rotina-de-testes.md` · `equipe.md` (`PROC-0001`…`PROC-0007`)
 
 ### 5. Integridade e evidências
 
 | Onde | Conteúdo |
 |---|---|
 | `07_ESTADO/` | `modulos.md`, `tarefas.md` (`TASK-*`), `bugs.md`, `pendencias.md` (`PEND-*`) |
-| `09_EVIDENCIAS/testes/` | `TEST-0001` (integridade do projeto) |
+| `09_EVIDENCIAS/testes/` | `TEST-0001` (integridade) e `TEST-0002` (ciclo 1 de testes) |
 | `09_EVIDENCIAS/validacoes/` | `VALIDACAO-0001` (Passo 1.10 do SMPP) |
 | `09_EVIDENCIAS/conversas/` | conversa recuperada de 2026-12-07 (histórico, não normativo) |
 | `tests/check-memoria.js` | verificador (`npm run check:memoria`) |
+| `teste/teste.md` (branch `main`) | rotina completa de testes (`REQ-0305`) |
 
 ### 6. Transmissão de conhecimento — `08_TRANSMISSAO/`
 

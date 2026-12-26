@@ -108,6 +108,30 @@
       "versao_conhecida": "clone raso, 1 commit visivel (4625831)",
       "finalidade": "Prova da remocao do Firebase e do estado de main",
       "classificacao": "confirmado-por-evidencia"
+    },
+    {
+      "id": "SRC-0013",
+      "caminho": "teste/teste.md",
+      "tipo": "rotina-de-testes",
+      "versao_conhecida": "v2 (main @ c5a19e5)",
+      "finalidade": "Rotina completa de testes e registro do ciclo 1",
+      "classificacao": "confirmado-por-evidencia"
+    },
+    {
+      "id": "SRC-0014",
+      "caminho": "equipe.md",
+      "tipo": "documento-ausente",
+      "versao_conhecida": "desconhecida",
+      "finalidade": "Norma de equipe citada na ordem de 2026-12-26",
+      "classificacao": "nao-verificado"
+    },
+    {
+      "id": "SRC-0015",
+      "caminho": "ordem do responsavel (2026-12-26, nesta sessao)",
+      "tipo": "instrucao",
+      "versao_conhecida": "texto literal na conversa",
+      "finalidade": "Requisitos de processo, rotina de testes e equipe simulada",
+      "classificacao": "declarado-pelo-responsavel"
     }
   ]
 }

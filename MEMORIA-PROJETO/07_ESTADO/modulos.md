@@ -3,7 +3,7 @@
 - **Registro:** EST-0001
 - **Status:** ATUAL
 - **Última verificação do estado real:** 2026-12-26 (inspeção de código + `npm run check`)
-- **Base:** `main` @ `4625831`
+- **Base:** `main` @ `c5a19e5` (produto) · branch `memoria` para esta memória
 
 | Módulo / área | Estado | Verificação |
 |---|---|---|
@@ -26,6 +26,7 @@
 | `index.html`, `song.html` | PRONTO | assets resolvem; 1 módulo cada |
 | `tests/check-project.js` | PRONTO | verde em 2026-12-26 (`TEST-0001`) |
 | `tests/check-memoria.js` | NOVO em 2026-12-26 | valida esta memória |
+| `teste/teste.md` | NOVO em 2026-12-26 (`main`) | rotina completa de testes, ciclo 1 executado (`TEST-0002`) |
 | `.github/workflows/pages.yml` | PRONTO | verify + deploy |
 | `MEMORIA-PROJETO/` | NOVO em 2026-12-26 | `VALIDACAO-0001` |
 | Upload / escrita | **NÃO EXISTE** | proposta em `ADR-0007` |

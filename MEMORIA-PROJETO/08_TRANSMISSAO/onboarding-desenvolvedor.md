@@ -37,13 +37,24 @@ Sem `npm install`, sem build, sem banco. Detalhes em `PROC-0001`/`PROC-0002`.
 4. Página → serviço → repositório; página não chama a API do Drive.
 5. Nenhuma classe CSS nova sem estilo correspondente.
 
+## Testar antes de considerar pronto
+
+1. Atualize o cenário em `teste/teste.md` (branch `main`) — se não existe
+   cenário para a mudança, crie **antes** de codar (`REQ-0305`).
+2. Rode `npm run check` e o laço de sintaxe (`PROC-0006`).
+3. Execute o cenário no navegador e registre o resultado real na seção do ciclo.
+4. Erro encontrado → linha na seção 9 do `teste/teste.md` **e** registro em
+   `05_HISTORICO/problemas/`, antes de corrigir.
+
 ## Antes de abrir PR
 
 - [ ] `npm run check` verde.
 - [ ] `npm run check:memoria` verde se tocou na memória.
+- [ ] Cenário correspondente em `teste/teste.md` atualizado e executado.
 - [ ] Páginas testadas por HTTP (módulos ES não rodam em `file://`).
 - [ ] Requisito/ADR relacionados citados no PR.
 - [ ] Nenhum segredo, `.wav`, `.zip` ou credencial no diff.
+- [ ] Memória atualizada na branch `memoria` (`REQ-0301`, `REQ-0304`).
 
 ## Onde estão as respostas
 

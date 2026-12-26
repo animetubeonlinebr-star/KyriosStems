@@ -17,9 +17,10 @@ const ROOT = path.resolve(__dirname, '..');
 const MEMORY = path.join(ROOT, 'MEMORIA-PROJETO');
 const TRANSCRIPT = path.join('09_EVIDENCIAS', 'conversas');
 
-// MEM-xxx sao os criterios de aceitacao do SMPP, definidos em memoria.md (a
-// norma), nao registros desta memoria.
-const ID_PATTERN = /\b((?!MEM-)[A-Z]{2,10})-(\d{2,4})\b/g;
+// MEM-xxx sao criterios do SMPP (definidos em memoria.md) e TA-/TM-/TNF-xxx sao
+// casos da rotina de testes (definidos em teste/teste.md, branch main): nenhum
+// deles e registro desta memoria.
+const ID_PATTERN = /\b((?!MEM-|TA-|TM-|TNF-)[A-Z]{2,10})-(\d{2,4})\b/g;
 const DEFINITION =
   /^(?:#\s+([A-Z]{2,10}-\d{2,4})\s+—|-\s+\*\*Registro:\*\*\s+([A-Z]{2,10}-\d{2,4})|\|\s*\*\*([A-Z]{2,10}-\d{2,4})\*\*\s*\|)/gm;
 const STATUS = /^\s*-\s*(?:\*\*)?(?:Status|Estado)(?:\*\*)?:|\|\s*(?:Status|Estado)\s*\|/m;

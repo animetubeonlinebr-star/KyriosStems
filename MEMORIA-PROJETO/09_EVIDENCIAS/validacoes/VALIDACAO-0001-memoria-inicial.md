@@ -11,8 +11,8 @@
 
 | Item exigido | Como foi verificado | Resultado |
 |---|---|---|
-| Links e caminhos | verificador de links relativos em 81 documentos | OK |
-| Identificadores duplicados | 82 registros declarados, mapa de IDs | OK |
+| Links e caminhos | verificador de links relativos em 97 documentos | OK |
+| Identificadores duplicados | 99 registros declarados, mapa de IDs | OK |
 | Registros sem estado | todo registro precisa de `Status:`/`Estado:` ou coluna de status | OK |
 | Contradições | 3 conflitos documentados (`CONFLITO-0001`…`0003`) | REGISTRADAS, não resolvidas |
 | Requisitos sem origem | todo `REQ` cita `Origem:` (documento, código ou conversa) | OK |
@@ -47,6 +47,18 @@
 | MEM-010 | Estado documentado corresponde ao real | PARCIAL | conferido em 2026-12-26; sem teste automático contra o código |
 | MEM-011 | Alterações têm rastreabilidade | ATENDIDO | Git + `CHANGELOG.md` |
 | MEM-012 | Memória pode ser restaurada | NÃO TESTADO | sem backup/restauração executados |
+
+## Revalidação de 2026-12-26 (v2 — rotina de testes e processo)
+
+`npm run check:memoria` → OK (4 grupos, 0 problemas), 97 documentos e 99
+registros. O verificador passou a ignorar, como IDs de registro, os prefixos
+`MEM-` (critérios do SMPP), `TA-`/`TM-`/`TNF-` (casos da rotina de testes, em
+`teste/teste.md`) e `TST-P` — são identificadores de outras fontes, não registros
+desta memória.
+
+Lacunas que continuam abertas: `MEM-010` (estado documentado × real depende de
+nova inspeção a cada etapa), `MEM-012` (sem backup testado) e a ausência de
+`equipe.md` (`PEND-09`), que impede validar `REQ-0306` contra a norma original.
 
 ## Conclusão
 

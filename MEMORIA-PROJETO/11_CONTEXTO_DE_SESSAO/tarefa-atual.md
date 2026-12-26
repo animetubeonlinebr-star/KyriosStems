@@ -1,10 +1,21 @@
 # Contexto da sessão atual
 
-- **Tarefa:** `TASK-0001` — criar a memória persistente do projeto (SMPP)
-- **Status:** CONCLUIDA_E_VALIDADA
+- **Tarefa atual:** nenhuma em execução
+- **Última concluída:** `TASK-0005` — rotina de testes viva e processo de equipe
+- **Próxima sugerida:** `TASK-0003` (corrigir `BUG-0001`, `BUG-0007`, `BUG-0008`,
+  `BUG-0009` e reexecutar `TM-08`/`TM-15`)
 - **Data:** 2026-12-26
 - **Responsável:** agente OpenHands, a pedido do responsável do projeto
-- **Branch:** `memoria`
+- **Branches:** `main` (produto e testes) · `memoria` (esta memória, `ADR-0010`)
+
+## Histórico desta sessão
+
+| Tarefa | Entrega | Estado |
+|---|---|---|
+| `TASK-0001` | memória inicial (SMPP fases 1 a 5) | CONCLUIDA_E_VALIDADA |
+| `TASK-0005` | `teste/teste.md` + ciclo 1 + `PROC-0006`/`PROC-0007` + `REQ-0301`…`0306` | CONCLUIDA_E_VALIDADA |
+
+## Contexto de `TASK-0001` (histórico)
 
 ## Objetivo
 
