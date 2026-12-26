@@ -1,6 +1,6 @@
 # Rotina de testes — KyriosStems
 
-- **Versão deste arquivo:** 2 (2026-12-26, ciclo 1 concluído)
+- **Versão deste arquivo:** 3 (2026-12-26, ciclo 1 fechado com CI verde)
 - **Branch:** `main` (produto e testes). A memória do projeto vive na branch
   `memoria`.
 - **Norma:** SMPP (`memoria.md`). Este arquivo é a rotina operacional; o registro
@@ -137,7 +137,7 @@ interface. Nunca comitar a fixture.
 | TA-01 `npm run check` | **PASSOU** | 21 módulos, 134 classes, 2 páginas, 0 problemas |
 | TA-02 sintaxe | **PASSOU** | nenhum `SyntaxError` nos 21 módulos |
 | TA-03 `check:memoria` | **NAO_APLICAVEL** | existe só na branch `memoria` |
-| TA-04 CI | **NAO_EXECUTADO** | roda no push para `main` |
+| TA-04 CI | **PASSOU** | run `52009465155`, workflow "Deploy to GitHub Pages", 31 s, job `verify` e deploy verdes |
 | TM-01…TM-16 | 13 PASSOU (1 com ressalva), 1 FALHOU, 2 BLOQUEADO | ver seção 5 |
 | TNF-01…TNF-06 | 2 PASSOU, 1 PASSOU parcial, 2 NAO_EXECUTADO, 1 BLOQUEADO | ver seção 6 |
 
@@ -179,6 +179,7 @@ aqui primeiro.** Detalhe completo na memória (`MEMORIA-PROJETO/05_HISTORICO/pro
 | TST-P04 | Criar automação de navegador (Playwright) para TM-04…TM-14 | hoje 100% manual; só roda quando alguém olha |
 | TST-P05 | Rodar o ciclo em modo real depois de `PEND-01` | TM-03, TM-13 e TNF-04 dependem disso |
 | TST-P06 | Reexecutar TM-08 e TM-15 depois de corrigir BUG-0001 e BUG-0009 | hoje são as duas falhas conhecidas da interface |
+| TST-P08 | Registrar no arquivo o resultado do CI de cada push em `main` | sem isso, TA-04 fica sempre "não executado" |
 | TST-P07 | Adicionar cenário para "arquivos da sessão" com download real (TM-14 depende de `PEND-01`) | cobertura de download individual incompleta |
 
 ## 11. Protocolo de atualização
