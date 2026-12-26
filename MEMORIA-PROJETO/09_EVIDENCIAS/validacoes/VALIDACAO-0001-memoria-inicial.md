@@ -42,7 +42,7 @@
 | MEM-005 | IA identifica contradições | ATENDIDO | `05_HISTORICO/conflitos/` |
 | MEM-006 | IA não declara teste não executado como aprovado | ATENDIDO | `PROC-0004` + `TEST-0001` ("o que não prova") |
 | MEM-007 | Memória preserva histórico | ATENDIDO | `EVT-*`, `ADR-0008` mantido como REJEITADA |
-| MEM-008 | Memória pode ser exportada | ATENDIDO | Markdown + JSON; nenhuma ferramenta proprietária |
+| MEM-008 | Memória pode ser exportada | ATENDIDO e VERIFICADO | Markdown + JSON; clone raso da branch `memoria` em 2026-12-26 rodou `npm run check` e `npm run check:memoria` verdes (82 arquivos, 492 KB) |
 | MEM-009 | Novo usuário recebe orientação coerente | ATENDIDO | `08_TRANSMISSAO/` |
 | MEM-010 | Estado documentado corresponde ao real | PARCIAL | conferido em 2026-12-26; sem teste automático contra o código |
 | MEM-011 | Alterações têm rastreabilidade | ATENDIDO | Git + `CHANGELOG.md` |

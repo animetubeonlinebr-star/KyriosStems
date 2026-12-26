@@ -21,6 +21,9 @@ histórico é o Git do repositório).
   registra as alternativas rejeitadas em 2026-12-07.
 - **Estrutura:** acrescentado `05_HISTORICO/conflitos/` (modelo 8.3 do SMPP) à
   estrutura da seção 4, por necessidade de preservar contradições.
+- **Exportabilidade (MEM-008):** verificada por clone raso da branch em
+  2026-12-26; `npm run check` e `npm run check:memoria` verdes fora do ambiente
+  original.
 - **Nota operacional:** durante a validação, um `.zip` de evidência dentro de
   `.agent_tmp/` reprovou `npm run check` (origem de `BUG-0005`); o artefato foi
   movido para fora do repositório.
