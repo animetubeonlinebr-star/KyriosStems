@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Registro da memoria do KyriosStems",
+  "description": "Campos minimos de um registro, conforme SMPP secao 5.1. Os registros vivem em Markdown com cabecalho em lista; este schema define o contrato equivalente em JSON.",
+  "type": "object",
+  "required": ["id", "titulo", "tipo", "status", "versao", "criado_em", "atualizado_em", "origem", "responsavel", "fontes"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(REQ|ADR|EVT|BUG|PROC|TEST|EVD|TASK|RISK|SOL|TENT|PEND|SRC|IDT|ARQ|EST|TRN|CONFLITO|VALIDACAO)-[0-9]{2,4}$"
+    },
+    "titulo": { "type": "string", "minLength": 5 },
+    "tipo": {
+      "type": "string",
+      "enum": ["identidade", "requisito", "arquitetura", "decisao", "evento", "problema", "solucao", "tentativa", "procedimento", "teste", "evidencia", "tarefa", "pendencia", "risco", "fonte", "conflito", "estado", "transmissao"]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "PROPOSTO", "EM_ANALISE", "APROVADO", "EM_IMPLEMENTACAO", "IMPLEMENTADO",
+        "TESTADO", "REJEITADO", "SUPERADO", "PENDENTE",
+        "ACEITA", "PROPOSTA", "REJEITADA",
+        "ABERTO", "RESOLVIDO", "EM_USO", "ARQUIVADO",
+        "NAO_EXECUTADO", "PASSOU", "FALHOU", "BLOQUEADO", "NAO_APLICAVEL",
+        "CONCLUIDA_E_VALIDADA", "IMPLEMENTADA_AGUARDANDO_TESTES",
+        "PARCIALMENTE_CONCLUIDA", "BLOQUEADA", "CANCELADA"
+      ]
+    },
+    "versao": { "type": "integer", "minimum": 1 },
+    "criado_em": { "type": "string", "format": "date" },
+    "atualizado_em": { "type": "string", "format": "date" },
+    "origem": { "type": "string", "minLength": 3 },
+    "responsavel": { "type": "string", "minLength": 3 },
+    "fontes": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "relacionamentos": { "type": "array", "items": { "type": "string" } },
+    "observacoes": { "type": "string" }
+  }
+}

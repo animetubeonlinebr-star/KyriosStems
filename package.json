@@ -5,7 +5,8 @@
   "description": "Personal Worship Multitrack Library — biblioteca pessoal de sessões de louvor prontas para DAW. Estática, no GitHub Pages, com os arquivos no Google Drive.",
   "scripts": {
     "serve": "python3 -m http.server 12000",
-    "check": "node tests/check-project.js"
+    "check": "node tests/check-project.js",
+    "check:memoria": "node tests/check-memoria.js"
   },
   "devDependencies": {}
 }

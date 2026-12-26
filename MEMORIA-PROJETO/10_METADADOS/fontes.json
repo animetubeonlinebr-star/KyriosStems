@@ -1,0 +1,113 @@
+{
+  "projeto": "KyriosStems",
+  "atualizado_em": "2026-12-26",
+  "nota": "Inventário das fontes consultadas para construir a memória (SMPP, Passo 1.2) e a classificação de cada uma (Passo 1.3).",
+  "classificacoes": [
+    "confirmado-por-evidencia",
+    "declarado-pelo-responsavel",
+    "aprovado-formalmente",
+    "proposto",
+    "hipotese",
+    "nao-verificado",
+    "contraditorio",
+    "obsoleto"
+  ],
+  "fontes": [
+    {
+      "id": "SRC-0001",
+      "caminho": "README.md",
+      "tipo": "documentacao",
+      "versao_conhecida": "main @ 4625831",
+      "finalidade": "Produto, estrutura da pasta no Drive, configuracao, limitacoes",
+      "classificacao": "declarado-pelo-responsavel"
+    },
+    {
+      "id": "SRC-0002",
+      "caminho": "AGENTS.md",
+      "tipo": "documentacao-para-ia",
+      "versao_conhecida": "main @ 4625831",
+      "finalidade": "Convencoes, armadilhas conhecidas, historico de arquiteturas",
+      "classificacao": "declarado-pelo-responsavel"
+    },
+    {
+      "id": "SRC-0003",
+      "caminho": "js/",
+      "tipo": "codigo-fonte",
+      "versao_conhecida": "21 modulos + 2 paginas",
+      "finalidade": "Estado real da implementacao",
+      "classificacao": "confirmado-por-evidencia"
+    },
+    {
+      "id": "SRC-0004",
+      "caminho": "tests/check-project.js",
+      "tipo": "verificacao",
+      "versao_conhecida": "main @ 4625831",
+      "finalidade": "Prova estatica de imports, classes, assets e midia",
+      "classificacao": "confirmado-por-evidencia"
+    },
+    {
+      "id": "SRC-0005",
+      "caminho": ".github/workflows/pages.yml",
+      "tipo": "configuracao-ci",
+      "versao_conhecida": "main @ 4625831",
+      "finalidade": "Como o site e publicado e o que vai para o artefato",
+      "classificacao": "confirmado-por-evidencia"
+    },
+    {
+      "id": "SRC-0006",
+      "caminho": "js/core/config.js",
+      "tipo": "configuracao",
+      "versao_conhecida": "placeholders",
+      "finalidade": "Credencial de leitura e pasta raiz",
+      "classificacao": "confirmado-por-evidencia"
+    },
+    {
+      "id": "SRC-0007",
+      "caminho": "exemplo/song.json",
+      "tipo": "modelo-de-dados",
+      "versao_conhecida": "main @ 4625831",
+      "finalidade": "Campos aceitos em song.json",
+      "classificacao": "confirmado-por-evidencia"
+    },
+    {
+      "id": "SRC-0008",
+      "caminho": "Designe/telas_desktop.jpg, Designe/telas_Mobile.jpg",
+      "tipo": "mockup",
+      "versao_conhecida": "desconhecida",
+      "finalidade": "Referencia visual",
+      "classificacao": "nao-verificado"
+    },
+    {
+      "id": "SRC-0009",
+      "caminho": "MEMORIA-PROJETO/09_EVIDENCIAS/conversas/2026-12-07-conversa-81d336b4.md",
+      "tipo": "conversa",
+      "versao_conhecida": "2026-12-07, 73 eventos",
+      "finalidade": "Origem das propostas sobre banco e envio; alternativas rejeitadas",
+      "classificacao": "proposto"
+    },
+    {
+      "id": "SRC-0010",
+      "caminho": "css/admin.css",
+      "tipo": "codigo-fonte",
+      "versao_conhecida": "696 linhas",
+      "finalidade": "Residuo do painel removido",
+      "classificacao": "obsoleto"
+    },
+    {
+      "id": "SRC-0011",
+      "caminho": "memoria.md",
+      "tipo": "norma",
+      "versao_conhecida": "SMPP 1.0",
+      "finalidade": "Regras que esta memoria segue",
+      "classificacao": "aprovado-formalmente"
+    },
+    {
+      "id": "SRC-0012",
+      "caminho": "historico git",
+      "tipo": "versionamento",
+      "versao_conhecida": "clone raso, 1 commit visivel (4625831)",
+      "finalidade": "Prova da remocao do Firebase e do estado de main",
+      "classificacao": "confirmado-por-evidencia"
+    }
+  ]
+}

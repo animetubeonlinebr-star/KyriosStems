@@ -1,0 +1,42 @@
+{
+  "projeto": "KyriosStems",
+  "memoria": {
+    "versao": 1,
+    "criada_em": "2026-12-26",
+    "norma": "memoria.md (SMPP 1.0)",
+    "branch": "memoria",
+    "base_do_codigo": "main @ 4625831",
+    "idioma": "pt-BR"
+  },
+  "camadas": {
+    "1_contexto_operacional": ["11_CONTEXTO_DE_SESSAO/tarefa-atual.md"],
+    "2_conhecimento_consolidado": ["01_IDENTIDADE/", "02_REQUISITOS/", "03_ARQUITETURA/", "04_DECISOES/ADR/"],
+    "3_memoria_historica": ["05_HISTORICO/eventos/", "05_HISTORICO/problemas/", "05_HISTORICO/solucoes/", "05_HISTORICO/tentativas/", "05_HISTORICO/conflitos/"],
+    "4_memoria_procedimental": ["06_PROCEDIMENTOS/"],
+    "5_integridade_e_evidencias": ["07_ESTADO/", "09_EVIDENCIAS/", "tests/check-memoria.js"],
+    "6_transmissao_de_conhecimento": ["08_TRANSMISSAO/", "AI_HANDOFF.md", "INDEX.md", "PROJECT_STATE.md"]
+  },
+  "contagens_em_2026_12_26": {
+    "requisitos": 19,
+    "adr": 9,
+    "eventos": 5,
+    "problemas": 6,
+    "solucoes": 2,
+    "tentativas": 1,
+    "conflitos": 3,
+    "tarefas": 4,
+    "pendencias": 8,
+    "procedimentos": 5,
+    "evidencias": 3
+  },
+  "verificacao": {
+    "comando": "npm run check:memoria",
+    "resultado_em_2026_12_26": "OK (4 grupos, 0 problemas)"
+  },
+  "fora_da_memoria": [
+    "codigo-fonte em js/ e css/",
+    "testes em tests/",
+    "documentacao de produto em README.md e AGENTS.md",
+    "norma em memoria.md"
+  ]
+}

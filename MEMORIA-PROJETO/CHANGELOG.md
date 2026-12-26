@@ -1,0 +1,26 @@
+# CHANGELOG da memória
+
+Registra alterações **desta memória** (não do produto; para o produto, o
+histórico é o Git do repositório).
+
+## 2026-12-26 — versão 1 (criação)
+
+- **Arquivos afetados:** `memoria.md`; `MEMORIA-PROJETO/**`; `tests/check-memoria.js`;
+  `package.json` (script `check:memoria`); `AGENTS.md` (ponteiro).
+- **Resumo:** memória inicial completa (identidade, requisitos, arquitetura,
+  9 ADRs, histórico, procedimentos, estado, transmissão, evidências, metadados).
+- **Motivo:** o projeto dependia de conversas; a conversa de 2026-12-07 foi
+  recuperada e precisava virar fonte externa, versionada e independente de modelo
+  (SMPP).
+- **Responsável:** agente OpenHands, a pedido do responsável do projeto.
+- **Tarefa:** `TASK-0001`.
+- **Validação:** `VALIDACAO-0001` (Passo 1.10) e `TEST-0001`.
+- **Descobertas registradas nesta versão:** `BUG-0001`…`BUG-0006`,
+  `CONFLITO-0001`…`CONFLITO-0003`, `PEND-01`…`PEND-08`.
+- **Decisões:** nenhuma nova. `ADR-0007` entrou como **PROPOSTA**; `ADR-0008`
+  registra as alternativas rejeitadas em 2026-12-07.
+- **Estrutura:** acrescentado `05_HISTORICO/conflitos/` (modelo 8.3 do SMPP) à
+  estrutura da seção 4, por necessidade de preservar contradições.
+- **Nota operacional:** durante a validação, um `.zip` de evidência dentro de
+  `.agent_tmp/` reprovou `npm run check` (origem de `BUG-0005`); o artefato foi
+  movido para fora do repositório.

@@ -34,6 +34,13 @@ npm run serve     # http://localhost:12000
 npm run check     # verificação de integridade (rápida, sem rede)
 ```
 
+## Memória do projeto
+
+A memória persistente (SMPP) vive em `MEMORIA-PROJETO/`. Comece por
+`MEMORIA-PROJETO/AI_HANDOFF.md`; o mapa está em `INDEX.md` e o estado verificado
+em `PROJECT_STATE.md`. `npm run check:memoria` valida links, identificadores,
+status e referências; a norma que rege o diretório é `memoria.md`.
+
 ## Estrutura
 
 ```text

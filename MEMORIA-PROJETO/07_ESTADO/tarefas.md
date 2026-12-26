@@ -1,0 +1,16 @@
+# Tarefas
+
+- **Registro:** EST-0002
+- **Atualizado em:** 2026-12-26
+
+| ID | Tarefa | Status | Responsável | Detalhe |
+|---|---|---|---|---|
+| [TASK-0001](TASK-0001-criar-memoria.md) | Criar a memória persistente do projeto | CONCLUIDA_E_VALIDADA | agente OpenHands | `11_CONTEXTO_DE_SESSAO/encerramentos/TASK-0001-encerramento.md` |
+| [TASK-0002](TASK-0002-envio-pelo-site.md) | Envio de sessões pelo site (proposta) | BLOQUEADA | responsável do projeto | aguarda `PEND-02` |
+| [TASK-0003](TASK-0003-limpar-residuos-do-painel.md) | Limpar resíduos do painel removido | TODO | — | `BUG-0001`, `BUG-0002`, `BUG-0003`, `BUG-0006` |
+| TASK-0004 | Conectar a biblioteca real do Drive | TODO | responsável do projeto | `PEND-01` |
+
+## Regra
+
+Tarefa só vira `CONCLUIDA_E_VALIDADA` com critério de aceitação verificado e
+evidência registrada. `npm run check` verde não valida comportamento.
