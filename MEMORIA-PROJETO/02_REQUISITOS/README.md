@@ -37,6 +37,17 @@ estado; o detalhe fica no arquivo indicado.
 | [REQ-0105](nao-funcionais/REQ-0105-segredos.md) | Nenhum segredo; API key restrita | IMPLEMENTADO no código / configuração PENDENTE |
 | [REQ-0106](nao-funcionais/REQ-0106-convencoes-verificaveis.md) | Convenções verificáveis pelo check | TESTADO |
 
+## Processo e engenharia
+
+| ID | Requisito | Estado |
+|---|---|---|
+| [REQ-0301](processo/REQ-0301-memoria-a-cada-etapa.md) | Memória atualizada a cada etapa | APROVADO |
+| [REQ-0302](processo/REQ-0302-branch-memoria-exclusiva.md) | Branch `memoria` exclusiva para memória | APROVADO |
+| [REQ-0303](processo/REQ-0303-onboarding-pela-memoria.md) | Agente/usuário novo parte da memória | APROVADO |
+| [REQ-0304](processo/REQ-0304-memoria-a-cada-push.md) | Memória atualizada a cada push | APROVADO |
+| [REQ-0305](processo/REQ-0305-rotina-de-testes-viva.md) | Rotina de testes viva em `teste/teste.md` | APROVADO / IMPLEMENTADO |
+| [REQ-0306](processo/REQ-0306-equipe-simulada.md) | Processo de equipe de desenvolvimento simulado | APROVADO / IMPLEMENTADO |
+
 ## Restrições externas
 
 | ID | Restrição | Estado |
@@ -47,5 +58,6 @@ estado; o detalhe fica no arquivo indicado.
 
 ## Convenção de identificadores
 
-`REQ-0xxx` funcional · `REQ-01xx` não funcional · `REQ-02xx` restrição externa.
+`REQ-0xxx` funcional · `REQ-01xx` não funcional · `REQ-02xx` restrição externa ·
+`REQ-03xx` processo/engenharia.
 Identificador não é reutilizado, mesmo se o requisito for rejeitado.
