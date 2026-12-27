@@ -20,6 +20,10 @@ histórico é o Git do repositório).
   em clone raso (refspec só mapeia `main`) — comando do portão e instrução do
   README corrigidos; rascunho duplicado da seção do README descartado antes do
   commit.
+- **Fechamento:** run `52034797323` ("Deploy to GitHub Pages", 34 s, verify +
+  deploy) passou; `TA-04` registrado como PASSOU em `teste/teste.md` v5
+  (`main @ 684ecec`), com a hora do run (27/12 00:57 UTC) porque o ciclo começou
+  em 26/12.
 - **Não alterado:** nenhuma linha de produto; mecanismo de leitura do Drive e
   interface intactos.
 

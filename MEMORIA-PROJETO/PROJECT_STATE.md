@@ -2,8 +2,8 @@
 
 - **Versão do projeto:** `package.json` 2.0.0 (`js/core/constants.js` ainda diz
   1.0.0 — `BUG-0004`)
-- **Base verificada:** `main @ 419ef3d` ("Documenta no README a memória e a rotina
-  de testes"); ciclos de teste: `c5a19e5` (ciclo 1) e `419ef3d` (ciclo 2)
+- **Base verificada:** `main @ 684ecec` ("Fecha o ciclo 2 com o resultado do CI");
+  ciclos de teste: `c5a19e5` (ciclo 1) e `419ef3d` (ciclo 2), ambos com CI verde
 - **Última verificação do estado real:** 2026-12-26 (inspeção de código +
   `npm run check` + `npm run check:memoria` + ciclo 1 de testes no navegador)
 - **Memória:** versão 3

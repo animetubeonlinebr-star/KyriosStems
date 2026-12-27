@@ -15,7 +15,7 @@
 | TA-01 `npm run check` | PASSOU | 21 módulos, 134 classes, 2 páginas, 0 problemas |
 | TA-02 sintaxe (21 módulos) | PASSOU | nenhum `SyntaxError` |
 | TA-03 `check:memoria` | NAO_APLICAVEL em `main` | roda nesta branch |
-| TA-04 CI | a verificar após o push | registrado no ciclo seguinte do arquivo |
+| TA-04 CI | PASSOU | run `52034797323`, "Deploy to GitHub Pages", 34 s (verify + deploy), em 2026-12-27 00:57 UTC |
 | TA-05 portões de documentação | PASSOU | `README.md` e `AGENTS.md` citam memória e testes; `AI_HANDOFF`, `PROJECT_STATE` e `equipe.md` existem em `origin/memoria` |
 | TM-17 descoberta pela documentação | PASSOU | seção "Memória e testes" responde o que é, onde está e para que serve |
 
