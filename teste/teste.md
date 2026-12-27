@@ -1,6 +1,6 @@
 # Rotina de testes — KyriosStems
 
-- **Versão deste arquivo:** 3 (2026-12-26, ciclo 1 fechado com CI verde)
+- **Versão deste arquivo:** 4 (2026-12-26, ciclos 1 e 2)
 - **Branch:** `main` (produto e testes). A memória do projeto vive na branch
   `memoria`.
 - **Norma:** SMPP (`memoria.md`). Este arquivo é a rotina operacional; o registro
@@ -52,12 +52,25 @@ módulos ES. **Sempre por HTTP** — módulos ES não carregam em `file://`.
 | TA-02 | laço de sintaxe (abaixo) | cada módulo de `js/` parseia | erro de sintaxe que o TA-01 não vê |
 | TA-03 | `npm run check:memoria` (branch `memoria`) | memória consistente: links, IDs, status, referências | memória mentindo |
 | TA-04 | GitHub Actions `verify` | o mesmo que TA-01 no ambiente de publicação | deploy bloqueado |
+| TA-05 | portões de documentação (abaixo) | `README.md` e `AGENTS.md` informam existência, local e utilidade da memória e dos testes, e os arquivos citados existem | quem chega não acha o contexto |
 
 ```bash
 # TA-02 — sintaxe de todos os módulos
 for f in $(find js -name "*.js"); do
   node --input-type=module -e "await import('file://$PWD/$f').catch(()=>{})" 2>&1 | grep -i syntaxerror
 done
+```
+
+```bash
+# TA-05 — portões de documentação (exige a branch memoria no remoto)
+# clone raso mapeia só main no refspec: busque a memoria explicitamente
+git fetch -q origin memoria:refs/remotes/origin/memoria
+grep -q "MEMORIA-PROJETO" README.md && grep -q "teste/teste.md" README.md \
+  && grep -q "MEMORIA-PROJETO" AGENTS.md \
+  && git show origin/memoria:MEMORIA-PROJETO/AI_HANDOFF.md > /dev/null \
+  && git show origin/memoria:MEMORIA-PROJETO/PROJECT_STATE.md > /dev/null \
+  && git show origin/memoria:MEMORIA-PROJETO/06_PROCEDIMENTOS/equipe.md > /dev/null \
+  && echo "TA-05 OK"
 ```
 
 **Limite declarado:** TA-01 é análise textual. Ele **não** detecta erro de
@@ -88,6 +101,7 @@ existir. Status possíveis: `PASSOU`, `FALHOU`, `BLOQUEADO`, `NAO_EXECUTADO`,
 | TM-14 | Arquivos da sessão | expandir "Arquivos (n)" | lista com nome, tamanho e botão de download; contagem bate | **PASSOU** (contagem exibida; download individual bloqueado pelo modo demo) |
 | TM-15 | Música inexistente | abrir `song.html?id=nao_existe` | mensagem de música não encontrada, sem tela em branco | **PASSOU com ressalva** — a mensagem e o botão "Voltar ao catálogo" aparecem, mas o título "Sessões" do esqueleto permanece acima do erro (BUG-0009) |
 | TM-16 | Navegação | cabeçalho, migalha "Catálogo / ...", rodapé | links levam ao catálogo; migalha reflete a música | **PASSOU** |
+| TM-17 | Descoberta pela documentação | ler `README.md` como alguém novo e localizar memória e testes | a seção "Memória e testes" diz **o que é, onde está (branch e caminho) e para que serve** cada artefato, sem precisar de conversa | **PASSOU** (ciclo 2) |
 
 ### 5.1 Como testar estados que a biblioteca de exemplo não alcança
 
@@ -144,6 +158,35 @@ interface. Nunca comitar a fixture.
 Resumo: o caminho principal (listar → buscar → abrir → recusar download em demo)
 está íntegro. As duas falhas da interface (BUG-0001 e BUG-0009) são resíduos da
 remoção do painel/esqueleto, não do fluxo principal.
+
+### Ciclo 2 — 2026-12-26 (escopo: descoberta pela documentação)
+
+- **Escopo:** provar que a documentação informa existência, local e utilidade da
+  memória e dos testes — sem abrir nenhuma tela.
+- **Código de aplicação:** inalterado desde o ciclo 1. `TM-01`…`TM-16` e
+  `TNF-01`…`TNF-06` **mantêm o resultado do ciclo 1**; não foram reexecutados.
+- **Ambiente:** Linux, Node v24.22.3, sem servidor local.
+
+| Verificação | Resultado | Observação |
+|---|---|---|
+| TA-01 `npm run check` | **PASSOU** | 21 módulos, 134 classes, 2 páginas, 0 problemas |
+| TA-02 sintaxe | **PASSOU** | nenhum `SyntaxError` |
+| TA-03 `check:memoria` | **NAO_APLICAVEL** | verificador vive na branch `memoria` |
+| TA-04 CI | **NAO_EXECUTADO** | verificado após o push deste ciclo |
+| TA-05 portões de documentação | **PASSOU** | `README.md` e `AGENTS.md` citam memória e testes; os arquivos citados existem em `origin/memoria` |
+| TM-17 descoberta pela documentação | **PASSOU** | a seção "Memória e testes" traz o que é, onde está e para que serve cada artefato |
+
+**Resultado inesperado do ciclo 2:** `git fetch origin memoria` **não** cria
+`origin/memoria` neste clone — o refspec mapeia só `main`. O comando do `TA-05` e
+a instrução do `README.md` passaram a usar
+`git fetch origin memoria:refs/remotes/origin/memoria`. Sem essa correção, o
+portão de documentação falharia em qualquer clone raso dizendo que a memória
+"não existe".
+
+**Resíduo evitado antes do commit:** o primeiro rascunho da seção do `README.md`
+ficou duplicado (duas subseções e a seção com o mesmo conteúdo). Corrigido antes
+de entrar no repositório — é o mesmo tipo de resíduo que gerou `BUG-0002` e
+`BUG-0006`.
 
 ## 9. Erros e resultados inesperados
 

@@ -148,6 +148,51 @@ carregam por `file://` (a origem é `null` e o navegador bloqueia).
 
 ---
 
+## Memória e testes: existência, local e utilidade
+
+O projeto tem dois artefatos que **não** são código e que precisam ser
+consultados antes de trabalhar: a memória do projeto e a rotina de testes.
+
+| Artefato | Onde está | Para que serve |
+|---|---|---|
+| **Memória do projeto** | branch `memoria`, pasta `MEMORIA-PROJETO/` | dar a uma IA ou pessoa nova o contexto que antes vivia em conversas: identidade, requisitos, arquitetura, decisões (ADRs), histórico, procedimentos, estado, pendências e evidências |
+| **Norma da memória** | branch `memoria`, `memoria.md` | regras de estrutura e manutenção que a memória segue (SMPP) |
+| **Ponto de entrada** | branch `memoria`, `MEMORIA-PROJETO/AI_HANDOFF.md` | regras não negociáveis, leitura mínima e "o que é verdade hoje" |
+| **Estado verificado** | branch `memoria`, `MEMORIA-PROJETO/PROJECT_STATE.md` | o que está implementado, testado, quebrado e pendente, com o commit conferido |
+| **Verificador da memória** | branch `memoria`, `tests/check-memoria.js` (`npm run check:memoria`) | acusar link quebrado, ID duplicado, registro sem status, referência órfã e credencial vazada |
+| **Rotina de testes** | `main`, `teste/teste.md` | cenários esperados, resultado real de cada ciclo, erros conhecidos e quando atualizar |
+| **Verificação estática** | `main`, `tests/check-project.js` (`npm run check`) | impedir publicação com import quebrado, classe sem estilo ou mídia versionada |
+| **Processo de equipe** | branch `memoria`, `MEMORIA-PROJETO/06_PROCEDIMENTOS/equipe.md` | papéis, portões e critérios de pronto/terminado usados em cada etapa |
+
+### Como consultar
+
+```bash
+git checkout memoria
+cat MEMORIA-PROJETO/AI_HANDOFF.md      # comece por aqui
+npm run check:memoria                  # valida a memória
+
+git checkout main
+cat teste/teste.md                     # rotina completa de testes
+```
+
+Sem trocar de branch: `git show memoria:MEMORIA-PROJETO/INDEX.md` e
+`git show memoria:MEMORIA-PROJETO/PROJECT_STATE.md`.
+
+Em clone raso, o refspec costuma trazer só `main`. Nesse caso, busque a branch
+antes: `git fetch origin memoria:memoria && git checkout memoria`.
+
+### Regras de convivência
+
+- A branch `memoria` é **exclusiva** para memória; código, páginas e testes vivem
+  em `main`. A decisão e o motivo estão em `ADR-0010` (na memória).
+- Toda etapa e **todo push em `main`** atualizam a memória.
+- Antes de testar, revisar e atualizar `teste/teste.md`; **todo erro** e **todo
+  resultado diferente do esperado** entram lá antes de qualquer correção.
+- Quem começa a trabalhar — pessoa ou IA — busca o contexto na memória, não em
+  conversa anterior.
+
+---
+
 ## Modo demonstração
 
 Enquanto `js/core/config.js` não estiver preenchido — ou se a leitura do Drive

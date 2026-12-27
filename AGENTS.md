@@ -27,6 +27,21 @@ pasta é o rótulo. Um `song.json` opcional acrescenta metadados.
 Escrever no Drive exigiria OAuth; por isso **a aplicação só lê**. A biblioteca é
 alimentada arrastando pastas no Drive — decisão deliberada desta etapa.
 
+## Memória e testes
+
+Não estão neste check-out por padrão:
+
+| Artefato | Onde | Para quê |
+|---|---|---|
+| Memória do projeto (SMPP) | branch `memoria`, `MEMORIA-PROJETO/` | decisões, requisitos, histórico, defeitos e pendências |
+| Norma e verificador | branch `memoria`, `memoria.md` e `npm run check:memoria` | regras e consistência da memória |
+| Rotina de testes | `main`, `teste/teste.md` | cenários, resultados por ciclo, erros conhecidos |
+| Processo de equipe | branch `memoria`, `MEMORIA-PROJETO/06_PROCEDIMENTOS/equipe.md` | papéis, portões, DoR/DoD |
+
+Antes de trabalhar: `git checkout memoria && cat MEMORIA-PROJETO/AI_HANDOFF.md`
+(ou `git show memoria:MEMORIA-PROJETO/AI_HANDOFF.md`). Detalhe no `README.md`,
+seção "Memória e testes".
+
 ## Comandos
 
 ```bash
