@@ -1,6 +1,6 @@
 # Rotina de testes — KyriosStems
 
-- **Versão deste arquivo:** 4 (2026-12-26, ciclos 1 e 2)
+- **Versão deste arquivo:** 5 (2026-12-26, ciclos 1 e 2 fechados com CI verde)
 - **Branch:** `main` (produto e testes). A memória do projeto vive na branch
   `memoria`.
 - **Norma:** SMPP (`memoria.md`). Este arquivo é a rotina operacional; o registro
@@ -172,7 +172,7 @@ remoção do painel/esqueleto, não do fluxo principal.
 | TA-01 `npm run check` | **PASSOU** | 21 módulos, 134 classes, 2 páginas, 0 problemas |
 | TA-02 sintaxe | **PASSOU** | nenhum `SyntaxError` |
 | TA-03 `check:memoria` | **NAO_APLICAVEL** | verificador vive na branch `memoria` |
-| TA-04 CI | **NAO_EXECUTADO** | verificado após o push deste ciclo |
+| TA-04 CI | **PASSOU** | run `52034797323`, "Deploy to GitHub Pages", 34 s (verify + deploy), executado em 2026-12-27 00:57 UTC |
 | TA-05 portões de documentação | **PASSOU** | `README.md` e `AGENTS.md` citam memória e testes; os arquivos citados existem em `origin/memoria` |
 | TM-17 descoberta pela documentação | **PASSOU** | a seção "Memória e testes" traz o que é, onde está e para que serve cada artefato |
 
