@@ -1,11 +1,11 @@
 {
   "projeto": "KyriosStems",
   "memoria": {
-    "versao": 2,
+    "versao": 3,
     "criada_em": "2026-12-26",
     "norma": "memoria.md (SMPP 1.0)",
     "branch": "memoria",
-    "base_do_codigo": "main @ c5a19e5",
+    "base_do_codigo": "main @ 419ef3d",
     "idioma": "pt-BR"
   },
   "camadas": {
@@ -41,17 +41,17 @@
     ]
   },
   "contagens_em_2026_12_26": {
-    "requisitos": 25,
+    "requisitos": 26,
     "adr": 10,
-    "eventos": 6,
+    "eventos": 7,
     "problemas": 9,
     "solucoes": 2,
     "tentativas": 1,
     "conflitos": 3,
-    "tarefas": 5,
+    "tarefas": 6,
     "pendencias": 10,
     "procedimentos": 7,
-    "evidencias": 4,
+    "evidencias": 5,
     "validacoes": 1
   },
   "verificacao": {

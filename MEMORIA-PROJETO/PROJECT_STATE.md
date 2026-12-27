@@ -2,11 +2,11 @@
 
 - **Versão do projeto:** `package.json` 2.0.0 (`js/core/constants.js` ainda diz
   1.0.0 — `BUG-0004`)
-- **Base verificada:** `main @ 2a9c373` ("Fecha o ciclo 1 com o resultado do CI");
-  o ciclo de testes rodou em `main @ c5a19e5`, clone raso
+- **Base verificada:** `main @ 419ef3d` ("Documenta no README a memória e a rotina
+  de testes"); ciclos de teste: `c5a19e5` (ciclo 1) e `419ef3d` (ciclo 2)
 - **Última verificação do estado real:** 2026-12-26 (inspeção de código +
   `npm run check` + `npm run check:memoria` + ciclo 1 de testes no navegador)
-- **Memória:** versão 2
+- **Memória:** versão 3
 
 ## Módulos existentes
 
@@ -36,6 +36,8 @@ Nenhum. `TASK-0002` (envio pelo site) está **bloqueada** e não iniciada.
 - Ciclo manual de comportamento (`TEST-0002`, 2026-12-26): catálogo, busca com e
   sem acento, filtros, estado sem resultado, página da música, agrupamento por
   DAW, recusa de download em modo demo, música inexistente e biblioteca vazia.
+- Ciclo de documentação (`TEST-0003`, 2026-12-26): `TA-05` (README e AGENTS
+  informam memória e testes) e `TM-17` (descoberta por quem chega).
 
 **Não testado:** modo real (Drive), download real, mobile, console limpo,
 acessibilidade de foco/contraste. Não existe automação de navegador.
@@ -75,6 +77,8 @@ valor real:
 2. **Responsável:** `PEND-01` (conectar a biblioteca real), `PEND-02` (envio pelo
    site) e `PEND-09` (`equipe.md`).
 3. **QA:** fechar `TST-P01`…`TST-P03` (toast, mobile, console) no próximo ciclo.
+4. **Documentação:** manter `TA-05` verde a cada push — o README é o mapa de
+   entrada e não pode perder os ponteiros (`REQ-0307`).
 
 ## Divergências entre memória e realidade
 

@@ -47,6 +47,7 @@ estado; o detalhe fica no arquivo indicado.
 | [REQ-0304](processo/REQ-0304-memoria-a-cada-push.md) | Memória atualizada a cada push | APROVADO |
 | [REQ-0305](processo/REQ-0305-rotina-de-testes-viva.md) | Rotina de testes viva em `teste/teste.md` | APROVADO / IMPLEMENTADO |
 | [REQ-0306](processo/REQ-0306-equipe-simulada.md) | Processo de equipe de desenvolvimento simulado | APROVADO / IMPLEMENTADO |
+| [REQ-0307](processo/REQ-0307-readme-informa-memoria-e-testes.md) | O README principal informa memória e testes | APROVADO / IMPLEMENTADO |
 
 ## Restrições externas
 

@@ -3,6 +3,26 @@
 Registra alterações **desta memória** (não do produto; para o produto, o
 histórico é o Git do repositório).
 
+## 2026-12-26 — versão 3 (README informa memória e testes)
+
+- **Arquivos afetados:** `README.md`, `AGENTS.md` e `teste/teste.md` v4 (`main`,
+  commit `419ef3d`); `REQ-0307`; `EVT-0007`; `TASK-0006`; `TEST-0003`; estado,
+  índice, changelog e metadados (memoria).
+- **Resumo:** seção "Memória e testes" no md principal do projeto, com existência,
+  local e utilidade de cada artefato; mapa curto no `AGENTS.md` de `main`; portão
+  `TA-05` e cenário `TM-17` na rotina de testes; ciclo 2 registrado.
+- **Motivo:** ordem do responsável em 2026-12-26 — quem chega ao projeto precisa
+  descobrir a memória e os testes pela documentação, não por conversa.
+- **Responsável:** agente OpenHands, a pedido do responsável do projeto.
+- **Tarefa:** `TASK-0006`.
+- **Validação:** `TEST-0003` (ciclo 2) e `VALIDACAO-0001`.
+- **Resultados inesperados:** `git fetch origin memoria` não cria `origin/memoria`
+  em clone raso (refspec só mapeia `main`) — comando do portão e instrução do
+  README corrigidos; rascunho duplicado da seção do README descartado antes do
+  commit.
+- **Não alterado:** nenhuma linha de produto; mecanismo de leitura do Drive e
+  interface intactos.
+
 ## 2026-12-26 — versão 2 (rotina de testes e processo de equipe)
 
 - **Arquivos afetados:** `teste/teste.md` (novo, em `main`, commit `c5a19e5`);

@@ -3,7 +3,7 @@
 - **Registro:** EST-0001
 - **Status:** ATUAL
 - **Última verificação do estado real:** 2026-12-26 (inspeção de código + `npm run check`)
-- **Base:** `main` @ `2a9c373` (produto) · branch `memoria` para esta memória
+- **Base:** `main` @ `419ef3d` (produto) · branch `memoria` para esta memória
 
 | Módulo / área | Estado | Verificação |
 |---|---|---|

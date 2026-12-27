@@ -2,7 +2,7 @@
 
 **Projeto:** KyriosStems — biblioteca pessoal de sessões de louvor prontas para
 DAW. Estática, no GitHub Pages, lendo uma pasta pública do Google Drive.
-**Memória:** versão 2, criada em 2026-12-26, base `main @ c5a19e5`.
+**Memória:** versão 3, criada em 2026-12-26, base `main @ 419ef3d`.
 **Norma:** `memoria.md` (SMPP 1.0), na raiz do repositório.
 
 ## Regras não negociáveis
@@ -42,6 +42,10 @@ DAW. Estática, no GitHub Pages, lendo uma pasta pública do Google Drive.
 | 7 | `06_PROCEDIMENTOS/equipe.md` | papéis, portões e DoD do processo |
 | 8 | `teste/teste.md` (branch `main`) | rotina de testes viva |
 
+O `README.md` de `main` tem a seção "Memória e testes" (existência, local e
+utilidade de cada artefato — `REQ-0307`): é por ali que um usuário novo chega
+aqui.
+
 ## O que é verdade hoje (2026-12-26)
 
 - Catálogo, página da música, busca/filtros e download: **implementados**.
@@ -53,6 +57,12 @@ DAW. Estática, no GitHub Pages, lendo uma pasta pública do Google Drive.
 - Ciclo 1 de testes executado em 2026-12-26 (`TEST-0002`): 13 cenários PASSOU,
   1 FALHOU, 2 BLOQUEADOS por falta de configuração do Drive.
 - Produto e testes em `main`; memória e `check:memoria` aqui (`ADR-0010`).
+- Dois ciclos de teste registrados: ciclo 1 (comportamento) e ciclo 2
+  (documentação, com `TA-05` e `TM-17`).
+
+> `README.md` e `AGENTS.md` **nesta branch** são cópias do commit em que a
+> memória nasceu. A versão vigente é a de `main`; ao citar conteúdo deles, leia em
+> `main`.
 
 ## Como conferir o estado
 

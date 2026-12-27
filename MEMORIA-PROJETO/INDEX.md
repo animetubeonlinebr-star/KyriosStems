@@ -1,6 +1,6 @@
 # INDEX — mapa da memória
 
-- Memória versão 2 · atualizada em 2026-12-26 · norma: `memoria.md`
+- Memória versão 3 · atualizada em 2026-12-26 · norma: `memoria.md`
 - Produto e testes em `main`; memória aqui (`ADR-0010`)
 - Fora daqui: `README.md` (produto), `AGENTS.md` (convenções), `js/`, `css/`,
   `tests/`, `exemplo/song.json`
@@ -22,13 +22,14 @@
 | `tarefa-atual.md` | tarefa em execução, restrições, referências |
 | `encerramentos/TASK-0001-encerramento.md` | encerramento da criação da memória |
 | `encerramentos/TASK-0005-encerramento.md` | encerramento da rotina de testes e do processo |
+| `encerramentos/TASK-0006-encerramento.md` | encerramento do README informando memória e testes |
 
 ### 2. Conhecimento consolidado
 
 | Pasta | Conteúdo | Índice próprio |
 |---|---|---|
 | `01_IDENTIDADE/` | objetivo, escopo, público-alvo, glossário | — |
-| `02_REQUISITOS/` | 25 requisitos: funcionais, não funcionais, restrições e processo (`REQ-03xx`) | `02_REQUISITOS/README.md` |
+| `02_REQUISITOS/` | 26 requisitos: funcionais, não funcionais, restrições e processo (`REQ-03xx`) | `02_REQUISITOS/README.md` |
 | `03_ARQUITETURA/` | visão geral, componentes, dados/integrações, diagrama e **proposta** de envio | — |
 | `04_DECISOES/ADR/` | 10 ADRs (`ADR-0001`…`ADR-0010`) | — |
 
@@ -36,7 +37,7 @@
 
 | Pasta | Conteúdo |
 |---|---|
-| `eventos/` | `EVT-0001`…`EVT-0006` (arquiteturas anteriores, remoção do Firebase, conversa de 2026-12-07, criação da memória, rotina de testes) |
+| `eventos/` | `EVT-0001`…`EVT-0007` (arquiteturas anteriores, remoção do Firebase, conversa de 2026-12-07, criação da memória, rotina de testes, README informando memória) |
 | `problemas/` | `BUG-0001`…`BUG-0009` |
 | `solucoes/` | `SOL-0001` (contrato de repositório), `SOL-0002` (verificação estática) |
 | `tentativas/` | `TENT-0001` (escrita anônima no Drive: rejeitada) |
@@ -52,7 +53,7 @@
 | Onde | Conteúdo |
 |---|---|
 | `07_ESTADO/` | `modulos.md`, `tarefas.md` (`TASK-*`), `bugs.md`, `pendencias.md` (`PEND-*`) |
-| `09_EVIDENCIAS/testes/` | `TEST-0001` (integridade) e `TEST-0002` (ciclo 1 de testes) |
+| `09_EVIDENCIAS/testes/` | `TEST-0001` (integridade), `TEST-0002` (ciclo 1) e `TEST-0003` (ciclo 2, documentação) |
 | `09_EVIDENCIAS/validacoes/` | `VALIDACAO-0001` (Passo 1.10 do SMPP) |
 | `09_EVIDENCIAS/conversas/` | conversa recuperada de 2026-12-07 (histórico, não normativo) |
 | `tests/check-memoria.js` | verificador (`npm run check:memoria`) |
